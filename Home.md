@@ -88,6 +88,47 @@ https://medium.com/bb-tutorials-and-thoughts/docker-attach-vs-exec-commands-473f
 
 >Both are used to explore the running container if you want to do that with the new command process or without exiting the running container use docker exec.
 
+__Manage containers__
+
+```
+docker run --name example -d ubuntu bash -c "lose /etc/password"
+
+docker logs example
+
+bash: lose: command not found
+```
+
+```
+docker kill container_name
+
+docker rm container_name
+```
+
+>So stop attempts to trigger a graceful shutdown by sending the standard POSIX signal SIGTERM, whereas killjust kills the process by default (but also allows to send any other signal)
+
+__Resource Constraint__
+
+*Memory limits
+
+```
+docker run --memory maximum-allowed-memory image-name command
+```
+*CPU limits
+
+```
+docker run --cpu-shares relative to other container
+
+docker run --cpu-quota to limit it in general
+```
+
+
+
+
+
+
+
+
+
 
 
 
