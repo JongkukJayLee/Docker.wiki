@@ -16,9 +16,7 @@ With this command, you can go into the docker using bash shell
 
 Outside, you can use docker ps -l --format=$FORMAT
 
-
-
-https://github.com/JongkukJayLee/Docker/blob/master/images/d1.jpg
+![pc1](https://github.com/JongkukJayLee/Docker/blob/master/images/d1.jpg)
 
 ```
 PS C:\Users\jongkukl> docker commit heuristic_gauss my-image-1
