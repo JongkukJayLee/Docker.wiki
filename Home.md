@@ -60,5 +60,36 @@ docker run -it my-image-1:latest bash
 
 (9) conform if there is test.txt file in new docker
 
+__Run processes in containers__
+
+```
+docker run --rm -ti ubuntu sleep 5
+
+--rm: clean up
+
+```
+
+```
+docker run -ti ubuntu bash -C "sleep 3; echo all done"
+
+After 3 sec, shows "all done"
+
+```
+
+```
+docker run -d -it ubuntu bash
+
+-d: run background
+```
+
+Docker — attach vs exec commands
+
+https://medium.com/bb-tutorials-and-thoughts/docker-attach-vs-exec-commands-473f591da3a8
+
+>Both are used to explore the running container if you want to do that with the new command process or without exiting the running container use docker exec.
+
+
+
+
 
 
