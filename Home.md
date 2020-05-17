@@ -108,12 +108,12 @@ docker rm container_name
 
 __Resource Constraint__
 
-*Memory limits
+* Memory limits
 
 ```
 docker run --memory maximum-allowed-memory image-name command
 ```
-*CPU limits
+* CPU limits
 
 ```
 docker run --cpu-shares relative to other container
