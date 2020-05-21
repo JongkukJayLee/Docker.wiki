@@ -137,6 +137,31 @@ Container Networking
 * Requires coordination between containers
 * Makes it easy to find the exposed ports
 
+![pc1](https://github.com/JongkukJayLee/Docker/blob/master/images/d2.jpg)
+
+```
+docker run --rm -it -p 45678:45678 -p 45679:45679 --name echo-server ubuntu:14.04 bash
+
+--rm: clean up
+-it: interact terminal
+-p: publish
+45678:45678 - internal/external port
+45679:45679 - second port
+
+```
+
+Both port can be used in internal network, and if putting words then both show the words.
+
+```
+> nc localhost 45678
+```
+
+```
+> nc localhost 45679
+```
+
+
+
 
 
 
