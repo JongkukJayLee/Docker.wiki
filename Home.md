@@ -1,4 +1,5 @@
 Learning Docker
+===============
 
 https://www.linkedin.com/learning/learning-docker-2/why-create-containers-using-docker?pathUrn=urn%3Ali%3AlyndaLearningPath%3A5c48d3fc498e244c8376de8c&u=2169170
 
@@ -120,6 +121,23 @@ docker run --cpu-shares relative to other container
 
 docker run --cpu-quota to limit it in general
 ```
+
+__Exposing ports__
+
+Container Networking
+
+* Programs in containers are isolated form the internet by default.
+* You can group your containers into "private" networks.
+* You explicitly choose who can connect to whom.
+* Expose ports to let connections in
+(docker allows access from outside network) 
+* Private networks to connect between containers
+* Explicitly specifies the port inside the container and outside
+* Exposes as many ports as you want
+* Requires coordination between containers
+* Makes it easy to find the exposed ports
+
+
 
 
 
