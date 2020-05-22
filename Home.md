@@ -160,8 +160,11 @@ Both port can be used in internal network, and if putting words then both show t
 > nc localhost 45679
 ```
 
+This time, we can connect 'netcat(nc)' inside client docker instead of local cmd.
 
-
+![pc1](https://github.com/JongkukJayLee/Docker/blob/master/images/d3.jpg)
+ 
+As you can see above picture, it works!
 
 
 
