@@ -183,6 +183,24 @@ ex: docker run -it -p 45678 -p 45679 my-image-netcat3
 
 ![pc1](https://github.com/JongkukJayLee/Docker/blob/master/images/d4.jpg)
 
+__Container networking__
+
+```
+> docker network ls                                                                                 
+NETWORK ID          NAME                DRIVER              SCOPE
+8d2792bbfe65        bridge              bridge              local
+44cd3792ef30        host                host                local
+97b1b094cba4        none                null                local
+```
+
+__bridge:__ used only among containers
+__host:__ used externally
+__none:__ no networking
+
+
+
+
+
 
 
 
