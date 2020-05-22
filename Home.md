@@ -3,6 +3,17 @@ Learning Docker
 
 https://www.linkedin.com/learning/learning-docker-2/why-create-containers-using-docker?pathUrn=urn%3Ali%3AlyndaLearningPath%3A5c48d3fc498e244c8376de8c&u=2169170
 
+__Useful Command:__
+
+```
+docker build -t dataextract-productdata . 
+docker run dataextract-productdata:latest -i
+docker run -p 8000:8000 dataextract-productdata:latest -i
+
+docker stop xxx
+docker rm xxx
+docker system prune -a
+```
 
 2. Using Docker
 ----------------
