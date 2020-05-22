@@ -208,8 +208,40 @@ __bridge:__ used only among containers
 __host:__ used externally
 __none:__ no networking
 
+3. Building Docker Images
+-------------------------
 
+__Tagging Images__
 
+* Tagging gives images names
+
+* docker commit tags images
+
+* Example of the name structure:
+
+```
+registry.example.com:port/organization/image-name:verson-tag
+or
+organization/image-name is often enough
+```
+
+__docker pull__
+
+* Run automatically by __docker run__
+
+* Useful for offline work
+
+* Opposite: docker push
+
+__Cleaning Up__
+
+* Images can accumulate quickly
+
+```
+docker rmi image-name:tag
+
+docker rmi image-id
+```
 
 
 
