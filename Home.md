@@ -142,6 +142,8 @@ Container Networking
 ```
 docker run --rm -it -p 45678:45678 -p 45679:45679 --name echo-server ubuntu:14.04 bash
 
+ex: docker run -it -p 45678:45678 -p 45679:45679 my-image-netcat3
+
 --rm: clean up
 -it: interact terminal
 -p: publish
@@ -163,8 +165,27 @@ Both port can be used in internal network, and if putting words then both show t
 This time, we can connect 'netcat(nc)' inside client docker instead of local cmd.
 
 ![pc1](https://github.com/JongkukJayLee/Docker/blob/master/images/d3.jpg)
- 
+
 As you can see above picture, it works!
+
+__Exposing Ports Dynamically__
+
+* The port inside the container is fixed
+* The port on the host is chosen from the unused ports
+* This allows many containers running programs with fixed ports
+* This often is used with a service discovery program like __kubernetes__
+
+We saw that we can explicitly define the exposing port internal and external docker. If we want automatically to define the external port, then we can omit the external port definition part. In this case, docker automatically search the unused ports and put a port of them.
+
+```
+ex: docker run -it -p 45678 -p 45679 my-image-netcat3
+```
+
+![pc1](https://github.com/JongkukJayLee/Docker/blob/master/images/d4.jpg)
+
+
+
+
 
 
 
